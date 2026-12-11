@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+included:
+  - ios/Sources
+disabled_rules:
+  - line_length
+  - todo
+  - type_body_length
+  - file_length
+  - cyclomatic_complexity
+  - function_body_length
+identifier_name:
+  min_length: 1
